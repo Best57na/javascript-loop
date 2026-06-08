@@ -2,5 +2,9 @@
 let scores = [100, 20, 3, 1000];
 let minScore;
 // Start coding here
-
+minScore = scores[0]
+for (let item of scores) {
+    if (minScore > item)
+        minScore = item
+}
 console.log(minScore);
